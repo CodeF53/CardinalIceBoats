@@ -19,6 +19,7 @@ import net.minecraft.util.Mth
 import net.minecraft.world.entity.vehicle.boat.AbstractBoat
 import net.minecraft.world.level.Level
 import net.minecraft.world.level.block.AirBlock
+import kotlin.math.min
 
 @Suppress("MagicNumber")
 object TurnPriming: TurnPrimingBase {
@@ -242,6 +243,12 @@ object TurnPriming: TurnPrimingBase {
         }
     }
 
+    fun clamp(value: Double,
+              min: Double,
+              max: Double): Double {
+        return if (value < min) min else min(value, max)
+    }
+
     private fun calculateNudge(world: Level,
                                start: Int,
                                end: Int,
@@ -256,7 +263,7 @@ object TurnPriming: TurnPrimingBase {
             if (world.getBlockState(rightBlockPos).block !is AirBlock)
                 nudge -= 1
         }
-        return Mth.clamp(nudge.toDouble(), -0.2, 0.2)
+        return clamp(nudge.toDouble(), -0.2, 0.2)
     }
 
     private fun MutableList<TickCountingTask>.runAll() {
