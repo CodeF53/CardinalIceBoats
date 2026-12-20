@@ -1,6 +1,6 @@
 [versions]
 detekt = "2+"
-kotlin = "2.4.0"
+kotlin = "2.5.0"
 shadowVer = "8.+"
 easyModVer = "[2.0+, 2.1)"
 
