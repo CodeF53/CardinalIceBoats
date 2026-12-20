@@ -30,6 +30,9 @@ remotes are mirrors and are updated on the maintainer's schedule.
   automated tests.
 - Do not claim something works unless you ran it. Say what was not checked.
 - When reading Minecraft or modloader APIs, name the exact version you read them from.
+- Do not assume how code behaves. Before you make a statement about the behaviour of code (this
+  project, a library, a Gradle plugin or Gradle itself) or build on it, read the source. If you did
+  not read the source, say so and read it first. General knowledge is not a source.
 
 ## 5. Copying or moving platform directories
 
