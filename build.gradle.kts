@@ -17,35 +17,16 @@ configurations.all {
     resolutionStrategy.cacheChangingModulesFor(0, "seconds")
 }
 
-
 modVersion {
-    semanticVersion = "2.1.0"
+    semanticVersion = "2.1.1"
     release = {
         System.getenv("IPNEXT_RELEASE") != null
     }
 }
 
 
-
 subprojects {
     group = "net.cardinalboats"
-/*
-    apply {
-        plugin(rootProject.libs.plugins.detekt.get().pluginId)
-    }
 
-    detekt {
-        config.setFrom(rootProject.files("config/detekt/detekt.yml"))
-    }
-*/
 
 }
-
-/*
-tasks.withType<Detekt>().configureEach {
-    reports {
-        html.required.set(true)
-        html.outputLocation.set(file("build/reports/detekt.html"))
-    }
-}
-*/

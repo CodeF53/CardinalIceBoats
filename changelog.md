@@ -1,15 +1,20 @@
 <!-- latest begin -->
+
 ### 2.1.0
 
-- Added support for Minecraft 26.2 and 26.3
-- Requires [libIPN](https://modrinth.com/mod/libipn) 
-- No longer supports Cloth Config
-- No longer needs Kotlin for Forge
-- No longer supports server-side installation
+- Added support for Minecraft 26.4.x
 
 
 <!-- latest end -->
 <!-- rest begin -->
+
+### 2.1.0
+
+- Added support for Minecraft 26.2 and 26.3
+- Requires [libIPN](https://modrinth.com/mod/libipn)
+- No longer supports Cloth Config
+- No longer needs Kotlin for Forge
+- No longer supports server-side installation
 
 ### 2.0.5
 
