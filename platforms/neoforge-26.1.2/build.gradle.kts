@@ -1,5 +1,3 @@
-import masecla.modrinth4j.model.version.ProjectVersion.*
-
 plugins {
     alias(libs.plugins.easymod)
 }
