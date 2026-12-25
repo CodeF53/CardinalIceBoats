@@ -19,11 +19,9 @@ easyMod {
 afterEvaluate {
     modrinth {
         this.failSilently.set(true)
-
         if (System.getenv("IPNEXT_RELEASE") != null) {
             token.set(System.getenv("MODRINTH_TOKEN"))
         }
-        this.versionType.set(VersionType.RELEASE.name)
     }
 }
 repositories {

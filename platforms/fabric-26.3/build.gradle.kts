@@ -18,6 +18,5 @@ afterEvaluate {
         if (System.getenv("IPNEXT_RELEASE") != null) {
             token.set(System.getenv("MODRINTH_TOKEN"))
         }
-        versionType.set(VersionType.RELEASE.name)
     }
 }

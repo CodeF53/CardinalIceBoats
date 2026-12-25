@@ -27,6 +27,4 @@ modVersion {
 
 subprojects {
     group = "net.cardinalboats"
-
-
 }
