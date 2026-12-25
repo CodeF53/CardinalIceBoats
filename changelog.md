@@ -1,6 +1,6 @@
 <!-- latest begin -->
 
-### 2.1.0
+### 2.1.1
 
 - Added support for Minecraft 26.4.x
 
